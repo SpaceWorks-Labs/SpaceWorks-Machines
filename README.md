@@ -244,7 +244,7 @@ Without Redis, development may set `JOBS_INPROCESS=true` to deliver email from t
 
 ## Design system
 
-Space Works Machines follows [SpaceWorks-Design](https://spaceworks-labs.github.io/SpaceWorks-Design/), the
+Space Works Machines follows [SpaceWorks-Design](https://system.spaceworkslabs.tech/), the
 only source of brand truth:
 
 - tokens for every colour, and light and dark modes; switching reveals the new mode in a circle from the
